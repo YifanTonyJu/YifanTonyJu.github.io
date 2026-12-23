@@ -11,22 +11,7 @@
       "methods": ["POST", "OPTIONS"]
     },
     {
-      "src": "/api/nba-scores",
-      "dest": "/api/nba-scores.js",
-      "methods": ["GET", "OPTIONS"]
-    },
-    {
-      "src": "/api/nba-diagnose",
-      "dest": "/api/nba-diagnose.js",
-      "methods": ["GET", "OPTIONS"]
-    },
-    {
-      "src": "/api/nba-stress-test",
-      "dest": "/api/nba-stress-test.js",
-      "methods": ["GET", "OPTIONS"]
-    },
-    {
-      "src": "/(?!api/).*\\.(css|js)$",
+      "src": "/(?!api/)(.*\\.(?:css|js))$",
       "dest": "/$1",
       "headers": {
         "Cache-Control": "public, max-age=60, s-maxage=60"
@@ -40,7 +25,7 @@
       }
     },
     {
-      "src": "/(?!api/).*\\.html$",
+      "src": "/(?!api/)(.*\\.html)$",
       "dest": "/$1"
     },
     {
